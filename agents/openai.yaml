@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI工作起步教练"
+  short_description: "把真实职业工作转化为可验证的AI实验和个人知识资产"
+  default_prompt: "Use $ai-work-starter to help me choose and run one verifiable AI work experiment."
+
+policy:
+  allow_implicit_invocation: true

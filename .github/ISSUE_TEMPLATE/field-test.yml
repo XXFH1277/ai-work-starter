@@ -1,0 +1,84 @@
+name: Field test report
+description: Report a real, privacy-safe use of AI Work Starter
+title: "[Field test] "
+labels:
+  - field-test
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share only anonymized, non-sensitive evidence. Do not paste work records, customer data, credentials, or complete conversations.
+  - type: input
+    id: occupation_context
+    attributes:
+      label: Occupation context
+      description: A broad, anonymized description such as “community worker” or “B2B sales.”
+    validations:
+      required: true
+  - type: dropdown
+    id: starting_mode
+    attributes:
+      label: Starting mode
+      options:
+        - Start
+        - Design
+        - Execute
+        - Review
+        - Deposit
+        - Revalidate
+        - Assess
+    validations:
+      required: true
+  - type: textarea
+    id: selected_task
+    attributes:
+      label: Task selected
+      description: Describe the input, output, recipient, and acceptance criterion without identifying anyone.
+    validations:
+      required: true
+  - type: checkboxes
+    id: funnel
+    attributes:
+      label: Evidence funnel completed
+      options:
+        - label: Baseline collected
+        - label: Real experiment completed
+        - label: Structured review completed
+        - label: Method reused in a second real instance
+        - label: User designed the next experiment independently
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Observed benefit and full cost
+      description: Include setup, human review, correction, and maintenance burden. Estimates must be labelled.
+    validations:
+      required: true
+  - type: textarea
+    id: failures
+    attributes:
+      label: Failures, counterexamples, or abandonment
+      description: Negative evidence is valuable. Explain what did not work or why the experiment stopped.
+    validations:
+      required: true
+  - type: dropdown
+    id: privacy_incident
+    attributes:
+      label: Did a privacy or security incident occur?
+      options:
+        - "No"
+        - "Yes — describe only the category, not sensitive details"
+    validations:
+      required: true
+  - type: textarea
+    id: friction
+    attributes:
+      label: Where did the process become difficult or stop?
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Publication check
+      options:
+        - label: I confirm this report contains no personal, confidential, restricted, or identifying information.
+          required: true
