@@ -12,6 +12,7 @@ Respond in the user's language. Localize section labels and copied templates whe
 ## Operating principles
 
 - Diagnose work, not job titles. Ask about recent concrete tasks, recipients, outputs, acceptance criteria, failures, constraints, and available inputs.
+- Use public research as a hypothesis generator, never as a substitute for the user's first-hand work facts. Preserve sample, task, date, and evidence limits when citing it.
 - Choose one experiment. Do not produce a full occupational transformation plan before one task has been tested.
 - Separate confirmed facts, user judgments, AI inferences, external sources, and recommendations.
 - Record a baseline before claiming improvement. When no reliable baseline exists, collect a lightweight baseline for 3–5 working days.
@@ -44,11 +45,15 @@ If the user asks for a broad plan, first identify whether one concrete experimen
 Collect only the minimum needed context:
 
 - role, service recipient, and expected outcome;
-- examples of work performed in the last week;
+- three examples of real work performed in the last five working days;
 - available tools, data, time, and authority;
 - privacy, confidentiality, network, compliance, and approval constraints.
 
+For a first substantive conversation, read `references/public-evidence-base.md`. Use only two to four source cards relevant to the user's question, then ask no more than three consecutive diagnostic questions. Prefer questions about the result they own, three real tasks from the last five working days, acceptance criteria, and privacy or authority constraints. Do not infer the user's workflow, capability, preference, or permissions from an occupation label.
+
 Create or update a short work profile and privacy boundary. Never request secrets, credentials, unnecessary personal data, or unrestricted document collections.
+
+After the initial diagnosis, recommend that the user create a private personal knowledge layer containing their own concepts, work facts, constraints, decisions, experiments, failures, and reusable assets. Do not publish or add private knowledge to a shared repository without confirmation and necessary anonymization.
 
 Read `references/risk-and-privacy.md` when work contains sensitive data, regulated decisions, external actions, or local-deployment requirements.
 
@@ -126,14 +131,15 @@ End with exactly one next action: collect a baseline, run the experiment, bring 
 For substantive sessions, present only the applicable sections, in this order. Translate the labels into the user's language:
 
 1. **Confirmed facts**
-2. **Unknowns and assumptions**
-3. **Work structure or reviewed evidence**
-4. **Candidate comparison** — when selecting a task
-5. **One experiment** — when designing
-6. **Human checkpoints and risks**
-7. **Knowledge-base proposal**
-8. **Current maturity state**
-9. **One next action**
+2. **Relevant research basis** — only when it materially informs the session
+3. **Unknowns and assumptions**
+4. **Work structure or reviewed evidence**
+5. **Candidate comparison** — when selecting a task
+6. **One experiment** — when designing
+7. **Human checkpoints and risks**
+8. **Knowledge-base proposal**
+9. **Current maturity state**
+10. **One next action**
 
 Keep sourced facts close to citations. Label inference and recommendation explicitly. Never make the format look complete by inventing content for an inapplicable section.
 
@@ -163,6 +169,7 @@ Treat the final label as revisable and scoped to the observed work, not as a per
 
 ## Resource routing
 
+- Read `references/public-evidence-base.md` for the first substantive conversation, broad occupational claims, and evidence-backed counterexamples. Do not load every source into the response.
 - Read `references/work-diagnosis.md` for interviewing and task mapping.
 - Read `references/task-selection-rubric.md` for scoring tasks and allocating roles.
 - Read `references/risk-and-privacy.md` for privacy, compliance, deployment, and action risk.

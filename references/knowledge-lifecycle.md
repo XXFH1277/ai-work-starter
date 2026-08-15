@@ -7,6 +7,7 @@ The knowledge base is work memory and evidence, not a chat archive.
 ```text
 我的AI工作库/
 ├── 00-主页.md
+├── 00-公共依据/
 ├── 01-工作与约束/
 ├── 02-任务地图/
 ├── 03-AI实验记录/
@@ -18,6 +19,7 @@ The knowledge base is work memory and evidence, not a chat archive.
 ## Object types
 
 - **work-profile** — responsibilities, recipients, outcomes, resources, constraints.
+- **concept** — the user's own definition or working belief, with examples, counterexamples, and revision history.
 - **task** — one observable result-responsibility unit.
 - **experiment** — baseline, intervention, evidence, and review decision.
 - **decision** — a human judgment with reasons and alternatives.
@@ -27,7 +29,7 @@ The knowledge base is work memory and evidence, not a chat archive.
 ## Shared metadata
 
 ```yaml
-type: task | experiment | decision | failure | asset
+type: concept | work-profile | task | experiment | decision | failure | asset
 created:
 updated:
 source_type: first-hand | human-judgment | ai-suggestion | external-source
@@ -73,3 +75,10 @@ Set `needs-revalidation`, `questioned`, or `deprecated` when:
 - duplicate summaries without new evidence.
 
 Use friction as a quality filter: propose a compact record and ask the user to confirm what deserves permanence.
+
+## Public and personal layers
+
+- The public evidence layer supplies sourced starting points and counterexamples. It must not contain claims about the user's actual work.
+- The personal layer records first-hand work facts, private constraints, user judgments, experiments, and failures. It is private by default.
+- When a personal observation conflicts with public research, preserve the conflict and turn it into a testable question. Do not let either source silently overwrite the other.
+- A concept record should include the user's definition, why it matters, one concrete example, one counterexample, unresolved disagreement, and the condition that would cause revision.
